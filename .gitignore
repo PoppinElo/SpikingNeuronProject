@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Generated diagnostic data
+output/diagnostics/
+output/benchmark_resolution/
+
+# Large generated simulation video (hosted in GitHub Releases)
+output/simulation.mp4
+
+# Previous simulation outputs
+output_before_diagnostics/
+
+# Previous local source versions and backups
+past_animation.py
+past_config.py
+*.backup
+*.optimized_backup
+
+# OS and editor files
+.DS_Store
+.vscode/
+.idea/
