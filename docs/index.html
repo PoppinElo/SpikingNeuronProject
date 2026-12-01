@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Simulation Animation | SpikingNeuronProject</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            min-height: 100vh;
+            background: #101318;
+            color: #e8edf2;
+            font-family: Arial, Helvetica, sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 40px 20px;
+        }
+
+        main {
+            width: 100%;
+            max-width: 1100px;
+        }
+
+        h1 {
+            font-size: clamp(1.8rem, 4vw, 2.7rem);
+            margin-bottom: 10px;
+        }
+
+        .subtitle {
+            color: #aab4c0;
+            margin-bottom: 30px;
+            line-height: 1.6;
+        }
+
+        .video-container {
+            position: relative;
+            width: 100%;
+            aspect-ratio: 16 / 9;
+            background: #000;
+            border: 1px solid #303844;
+            border-radius: 8px;
+            overflow: hidden;
+        }
+
+        .video-container iframe {
+            position: absolute;
+            inset: 0;
+            width: 100%;
+            height: 100%;
+            border: 0;
+        }
+
+        .links {
+            margin-top: 24px;
+            display: flex;
+            gap: 24px;
+            flex-wrap: wrap;
+        }
+
+        a {
+            color: #75baff;
+            text-decoration: none;
+        }
+
+        a:hover {
+            text-decoration: underline;
+        }
+
+        footer {
+            margin-top: 50px;
+            color: #788491;
+            font-size: 0.85rem;
+        }
+    </style>
+</head>
+
+<body>
+    <main>
+        <h1>SpikingNeuronProject</h1>
+
+        <p class="subtitle">
+            Time-resolved simulation of temporal pattern learning
+            through SRM dynamics and STDP.
+        </p>
+
+                <div class="video-container">
+            <iframe
+                src="https://www.youtube-nocookie.com/embed/iYeCk0iMP-k"
+                title="SpikingNeuronProject — SRM and STDP Simulation"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                referrerpolicy="strict-origin-when-cross-origin"
+                allowfullscreen>
+            </iframe>
+        </div>
+
+        <div class="links">
+            <a href="https://github.com/PoppinElo/SpikingNeuronProject/releases/latest">
+                View release
+            </a>
+
+            <a href="https://github.com/PoppinElo/SpikingNeuronProject">
+                View source code
+            </a>
+        </div>
+
+        <footer>
+            SpikingNeuronProject · v1.0.0
+        </footer>
+    </main>
+</body>
+</html>
