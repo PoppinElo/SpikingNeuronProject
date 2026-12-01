@@ -348,7 +348,7 @@ The dashboard should be interpreted together with the full time-resolved animati
 
 ### 6.2 Time-resolved simulation
 
-[**Simulation animation — MP4**](https://github.com/PoppinElo/SpikingNeuronProject/releases/latest)
+[**Simulation animation — Watch online**](https://poppinelo.github.io/SpikingNeuronProject/)
 
 The animation reconstructs the recorded simulation over time using three synchronized views:
 
